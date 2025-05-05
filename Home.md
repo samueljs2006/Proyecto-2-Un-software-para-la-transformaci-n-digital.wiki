@@ -66,7 +66,7 @@ graph TD
 | "Add" button	| Adds new task	| #4CAF50 |
 | AI button	|Activates auto-tagging	|#FF9800|
 
-## 📅 Devlog
+##  Devlog
 
 ### v1.0 - Current
 - Stable basic functionalities
